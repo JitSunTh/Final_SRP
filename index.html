@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Choose Activity</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      height: 100%;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      background: #f5f7fb;
+      color: #111;
+    }
+
+    .wrap {
+      min-height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 32px;
+    }
+
+    .card {
+      width: 100%;
+      max-width: 820px;
+      background: #ffffff;
+      border-radius: 12px;
+      box-shadow: 0 8px 30px rgba(15, 23, 42, 0.08);
+      padding: 28px;
+    }
+
+    h1 {
+      font-size: 20px;
+      font-weight: 700;
+      margin-bottom: 14px;
+      color: #0f172a;
+    }
+
+    p.lead {
+      margin-bottom: 20px;
+      color: #334155;
+    }
+
+    .grid {
+      display: grid;
+      gap: 14px;
+      grid-template-columns: repeat(3, 1fr);
+    }
+
+    /* Styled link boxes */
+    .option a {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      background: linear-gradient(180deg, #ffffff, #fbfdff);
+      border: 1px solid #e6eef8;
+      border-radius: 10px;
+      text-align: center;
+      min-height: 86px;
+      font-weight: 600;
+      color: #0b2447;
+      text-decoration: none;
+      transition: transform 150ms ease, box-shadow 150ms ease, border-color 150ms ease;
+    }
+
+    .option a:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 10px 30px rgba(11,36,71,0.08);
+      border-color: #cfe6ff;
+    }
+
+    @media (max-width: 640px) {
+      .grid { grid-template-columns: 1fr; }
+      .card { padding: 18px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <main class="card">
+      <h1>Choose which activity :</h1>
+      <p class="lead">Select an activity below to go to the related page.</p>
+
+      <div class="grid">
+        <div class="option">
+          <a href="BCC.html">1. Baha'i Children Class</a>
+        </div>
+        <div class="option">
+          <a href="JYP.html">2. Junior Youth Program</a>
+        </div>
+        <div class="option">
+          <a href="SC.html">3. Study Circle</a>
+        </div>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
